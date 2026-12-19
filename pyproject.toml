@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "swarm-forecast"
+version = "0.1.0"
+description = "Do forecasting agents work better as a team? Solo vs majority vote vs a shared-board swarm, with cost counted"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Yadavi Thirwani" }]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+keywords = ["multi-agent", "agent-swarms", "forecasting", "time-series", "ensembles", "llm-agents"]
+
+[project.optional-dependencies]
+llm = ["pydantic-ai-slim>=1.0"]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
